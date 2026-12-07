@@ -1,5 +1,4 @@
 import pygame
-from pygame.surface import Surface
 
 from circleshape import CircleShape
 from constants import LINE_WIDTH

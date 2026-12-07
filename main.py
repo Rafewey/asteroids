@@ -1,11 +1,12 @@
-import pygame
 import sys
 
+import pygame
+
 from asteroid import Asteroid
-from constants import SCREEN_HEIGHT, SCREEN_WIDTH
-from logger import log_state, log_event
-from player import Player
 from asteroidfield import AsteroidField
+from constants import SCREEN_HEIGHT, SCREEN_WIDTH
+from logger import log_event, log_state
+from player import Player
 from shot import Shot
 
 
@@ -32,7 +33,7 @@ def main():
 
     Shot.containers = (shots, drawable, updatable)
 
-    asteroid_field = AsteroidField()
+    AsteroidField()
 
     while True:
         log_state()
